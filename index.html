@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quadro do Nu qui dito 🐾</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+           <img src="imagem_200x200.png" alt="Numquidito" class="perfil-dog">
+            <div class="header-text">
+                <h1>Quadro do Nu qui dito</h1>
+                <p>"O importante não é o prazo, é o petisco no final."</p>
+            </div>
+        </div>
+        
+        <div class="input-area">
+            <input type="text" id="taskInput" placeholder="O que o vira-lata tem que fazer?">
+            <button onclick="addTask()">Adicionar Tarefa 🦴</button>
+        </div>
+    </header>
+
+    <div class="kanban-board">
+        <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)" ondragenter="dragEnter(event)" ondragleave="dragLeave(event)">
+            <h3><span class="emoji-header">😴</span>Dá até um desânimo...</h3>
+            <div class="task-list" id="todo"></div>
+        </div>
+
+        <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)" ondragenter="dragEnter(event)" ondragleave="dragLeave(event)">
+            <h3><span class="emoji-header">🦴</span>Tô fazendo, mas com fome</h3>
+            <div class="task-list" id="doing"></div>
+        </div>
+
+        <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)" ondragenter="dragEnter(event)" ondragleave="dragLeave(event)">
+            <h3><span class="emoji-header">🎾</span>Mereço um petisco!</h3>
+            <div class="task-list" id="done"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
